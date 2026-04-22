@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSN: Personal Webpage with AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="menu">
+        <button type="button" data-target="home" class="active">Home</button>
+        <button type="button" data-target="ai-log">AI Log</button>
+    </nav>
+    <h1>Welcome to CSN: Personal Webpage with AI</h1>
+    <div id="home">
+        <div class="logo">AI Logo Placeholder</div>
+        <div class="photo"><img src="cheese.jpg" alt="Cheese Wheel"></div>
+        <div class="about">
+            <h2>About Me</h2>
+            <p>Cheese is created through the magical process of transforming milk into a delicious, aged delight. It starts with milk from cows, goats, or sheep, where cultures and rennet are added to curdle the milk. The curds are separated from the whey, shaped, and aged to develop flavor. From soft cheeses like Brie to hard ones like Cheddar, each type has its own unique creation story.</p>
+        </div>
+        <div class="video">
+            <h2>My Video</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/8nXqcugV2Y4?autoplay=1&mute=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+    </div>
+    <section id="ai-log" class="ai-log hidden">
+        <h2>AI Log</h2>
+        <div id="aiLogBox" class="ai-log-box"></div>
+        <button id="clearLog" class="clear-log" type="button">Clear Log</button>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

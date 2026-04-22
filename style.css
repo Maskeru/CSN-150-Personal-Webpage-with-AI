@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(45deg, red, white, green);
+    color: #333;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px;
+    background: rgba(255,255,255,0.9);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+}
+
+.menu button {
+    border: none;
+    padding: 10px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.8);
+    transition: background 0.2s ease;
+}
+
+.menu button:hover,
+.menu button.active {
+    background: rgba(255,255,255,1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.hidden {
+    display: none;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.logo {
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.photo {
+    text-align: center;
+    padding: 20px;
+}
+
+.photo img {
+    max-width: 300px;
+    height: auto;
+    border: 5px solid white;
+    border-radius: 10px;
+}
+
+.about {
+    padding: 20px;
+    font-family: "Comic Sans MS", cursive;
+    background: rgba(255,255,255,0.8);
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.about h2 {
+    text-align: center;
+    color: #333;
+}
+
+.video {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.8);
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.video h2 {
+    color: #333;
+}
+
+.video iframe {
+    max-width: 100%;
+}
+
+.ai-log {
+    padding: 20px;
+    margin: 20px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 10px;
+}
+
+.ai-log-box {
+    min-height: 220px;
+    padding: 16px;
+    background: #f7f7f7;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow-y: auto;
+    max-height: 320px;
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+
+.clear-log {
+    display: block;
+    margin: 16px auto 0;
+    padding: 10px 18px;
+    background: #444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.clear-log:hover {
+    background: #222;
+}
